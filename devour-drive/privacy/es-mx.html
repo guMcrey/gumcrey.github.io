@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidad de Devour Drive para Android. Conoce los datos que se guardan en tu dispositivo, el uso de la conexión, los anuncios de Google AdMob y tus opciones de privacidad.">
+  <meta name="color-scheme" content="light">
+  <title>Política de privacidad · Devour Drive</title>
+  <link rel="canonical" href="https://gumcrey.github.io/devour-drive/privacy/es-mx.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://gumcrey.github.io/devour-drive/privacy/">
+  <link rel="alternate" hreflang="en" href="https://gumcrey.github.io/devour-drive/privacy/en.html">
+  <link rel="alternate" hreflang="es-MX" href="https://gumcrey.github.io/devour-drive/privacy/es-mx.html">
+  <link rel="alternate" hreflang="x-default" href="https://gumcrey.github.io/devour-drive/privacy/">
+  <link rel="stylesheet" href="../../policy.css">
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header">
+    <a class="brand" href="es-mx.html">Devour Drive</a>
+    <nav class="language-switch" aria-label="Idioma de la página">
+      <a href="./" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a>
+      <a href="en.html" lang="en" hreflang="en">English</a>
+      <a href="es-mx.html" lang="es-MX" hreflang="es-MX" aria-current="page">Español (México)</a>
+    </nav>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <div class="page-heading">
+      <h1>Política de privacidad</h1>
+      <p class="intro">Esta política se aplica a Devour Drive para Android (<code>com.devourdrive.app</code>) y a las páginas de privacidad del juego en este sitio.</p>
+      <p class="revision"><time datetime="2026-12-04">Actualizada el 4 de diciembre de 2026</time><span>Publicada por gumeracy</span></p>
+    </div>
+    <div class="reading-layout">
+      <aside class="contents">
+        <nav aria-label="En esta página">
+          <p class="contents-title">En esta página</p>
+          <a href="#datos">Datos del juego y preferencias</a>
+          <a href="#permisos">Permisos de Android</a>
+          <a href="#anuncios">Publicidad</a>
+          <a href="#opciones">Privacidad de anuncios</a>
+          <a href="#servicios">Alojamiento, intercambio de datos y seguridad</a>
+          <a href="#conservacion">Conservación y eliminación</a>
+          <a href="#derechos">Tus derechos y la privacidad de menores</a>
+          <a href="#contacto">Contacto y actualizaciones</a>
+        </nav>
+        <a class="contact-link" href="mailto:gumeracy@gmail.com">Contactar al desarrollador <span aria-hidden="true">↗</span></a>
+      </aside>
+      <article class="policy" aria-label="Política de privacidad de Devour Drive">
+        <div class="summary">
+          <h2>En resumen</h2>
+          <ul>
+            <li>Puedes jugar sin crear una cuenta. Tu progreso y tus preferencias se guardan en el dispositivo.</li>
+            <li>El juego se conecta a internet para obtener la configuración de las partidas. Las versiones con anuncios usan Google AdMob.</li>
+            <li>Los anuncios con recompensa son opcionales. Cuando estén disponibles, puedes revisar las opciones de privacidad de anuncios en la configuración del juego.</li>
+          </ul>
+        </div>
+
+        <section id="datos" aria-labelledby="datos-titulo">
+          <h2 id="datos-titulo">Datos del juego y preferencias</h2>
+          <dl class="permission-list">
+            <div><dt>Registros locales del juego</dt><dd>El juego guarda tu progreso en el tutorial y los niveles, tus monedas virtuales, mejoras, objetos y equipo, el tiempo de juego y los registros de partidas y recompensas. Estos datos permiten retomar el progreso, aplicar límites diarios y evitar que se otorgue la misma recompensa dos veces. El juego conserva estos registros en su almacenamiento privado y no los sincroniza con un servidor del desarrollador.</dd></div>
+            <div><dt>Idioma y audio</dt><dd>El juego lee las preferencias de idioma del dispositivo para seleccionar un idioma compatible y guarda la configuración de audio en el dispositivo.</dd></div>
+            <div><dt>Configuración del juego</dt><dd>Al iniciar, el juego intenta descargar la configuración de las partidas de <code>osscdn.kerzhi.com</code>. El servicio de alojamiento recibe la dirección IP de la conexión y, si puede atender la solicitud, la ruta de la configuración solicitada. La solicitud no incluye tu progreso guardado ni tu identificador de publicidad. Si falla, el juego usa la configuración incluida en la aplicación.</dd></div>
+            <div><dt>Soporte por correo electrónico</dt><dd>Si escribes al desarrollador, recibiremos tu dirección de correo, el mensaje y los archivos u otros datos que decidas incluir. Los usamos para responderte, brindarte soporte y atender solicitudes de privacidad.</dd></div>
+          </dl>
+        </section>
+
+        <section id="permisos" aria-labelledby="permisos-titulo">
+          <h2 id="permisos-titulo">Permisos de Android</h2>
+          <dl class="permission-list">
+            <div><dt>Internet y estado de la conexión</dt><dd>Los permisos de acceso a internet y de consulta del estado de la red y del Wi-Fi permiten al juego obtener su configuración y a los servicios de Google verificar la conexión, cargar anuncios y consultar las opciones de privacidad.</dd></div>
+            <div><dt>Identificador de publicidad y estado básico del teléfono</dt><dd>El SDK de Google Mobile Ads declara permisos para acceder al identificador de publicidad de Android y consultar el estado básico del teléfono en modo de solo lectura (<code>READ_BASIC_PHONE_STATE</code>). Este último permiso abarca datos como el tipo de red móvil y no da acceso a tu número de teléfono ni a tu historial de llamadas. La siguiente sección explica cómo trata los identificadores el SDK de Google.</dd></div>
+            <div><dt>Tareas del sistema</dt><dd>Las bibliotecas de Android declaran permisos para mantener activo el dispositivo durante la ejecución de tareas y usar servicios en primer plano. También declaran un permiso protegido por firma que limita el acceso a los receptores internos de mensajes de Android.</dd></div>
+          </dl>
+          <p>El juego no solicita acceso a la cámara, el micrófono, los contactos, las fotos, los archivos compartidos ni la ubicación del dispositivo. Google puede estimar tu ubicación aproximada a partir de la dirección IP sin el permiso de ubicación de Android.</p>
+        </section>
+
+        <section id="anuncios" aria-labelledby="anuncios-titulo">
+          <h2 id="anuncios-titulo">Publicidad</h2>
+          <p>Las versiones con publicidad usan <strong>Google AdMob</strong> para mostrar anuncios opcionales con recompensa y anuncios intersticiales de pantalla completa. Los intersticiales pueden aparecer cuando sales de la pantalla de resultados al final de una partida. Los anuncios con recompensa pueden darte la oportunidad de revivir, monedas adicionales o un suministro para la siguiente partida. Puedes rechazar la oferta y seguir jugando con normalidad. La recompensa se concede al cumplir las condiciones de visualización. Si cierras el anuncio antes de tiempo o hay un error de carga, es posible que no recibas la recompensa.</p>
+          <p>En las versiones con AdMob, Google indica que su SDK de Mobile Ads de nueva generación recopila y comparte automáticamente los siguientes tipos de datos para mostrar anuncios, realizar análisis y prevenir fraudes.</p>
+          <ul>
+            <li>Dirección IP y ubicación aproximada estimada a partir de ella.</li>
+            <li>Interacciones con el juego y los anuncios, como aperturas de la aplicación, toques y reproducciones de video.</li>
+            <li>Datos de diagnóstico y rendimiento, como registros de fallas, tiempo de inicio y bloqueos de la aplicación.</li>
+            <li>Identificador de publicidad de Android, identificador del conjunto de apps y, cuando corresponda, otros identificadores relacionados con cuentas que tienen una sesión iniciada en el dispositivo.</li>
+          </ul>
+          <p>Consulta la <a href="https://policies.google.com/privacy?hl=es-419">Política de Privacidad de Google</a>, la información sobre <a href="https://policies.google.com/technologies/partner-sites?hl=es-419">cómo utiliza Google los datos de las apps que usan sus servicios</a> y la <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure?hl=es-419">divulgación de datos del SDK</a>.</p>
+        </section>
+
+        <section id="opciones" aria-labelledby="opciones-titulo">
+          <h2 id="opciones-titulo">Privacidad de anuncios</h2>
+          <p>La plataforma User Messaging Platform (UMP) de Google verifica si se deben mostrar opciones de privacidad de anuncios y presenta un formulario cuando corresponde. El juego solicita anuncios solo cuando UMP indica que puede hacerlo. Si la opción está disponible, abre la configuración del juego y selecciona <strong>Privacidad de anuncios</strong> para revisar tus preferencias. Google puede tratar datos al mostrar anuncios no personalizados para publicarlos, limitar su frecuencia, medir su rendimiento y prevenir fraudes.</p>
+          <p>La configuración de Android también ofrece opciones para restablecer o eliminar el identificador de publicidad, según la versión del sistema. Consulta la <a href="https://support.google.com/googleplay/answer/3405269?hl=es-419">ayuda de Google sobre el identificador de publicidad</a>.</p>
+        </section>
+
+        <section id="servicios" aria-labelledby="servicios-titulo">
+          <h2 id="servicios-titulo">Alojamiento, intercambio de datos y seguridad</h2>
+          <p>Google trata los datos de publicidad y consentimiento mediante AdMob y UMP. Según Google, el SDK de anuncios cifra mediante TLS los datos que recopila mientras se transmiten. Google y GitHub pueden tratar datos en otros países según lo descrito en sus políticas de privacidad.</p>
+          <p>GitHub Pages aloja esta política y registra las direcciones IP de quienes la visitan por motivos de seguridad. Estas páginas no incluyen anuncios, herramientas de análisis ni scripts de seguimiento. Consulta la <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">Declaración de privacidad general de GitHub</a>.</p>
+        </section>
+
+        <section id="conservacion" aria-labelledby="conservacion-titulo">
+          <h2 id="conservacion-titulo">Conservación y eliminación</h2>
+          <p>Los datos locales permanecen en el dispositivo hasta que borres los datos del juego desde la configuración de Android o desinstales la aplicación. Esto puede borrar tu progreso y tus recompensas. Según la configuración de copia de seguridad y transferencia de Android, el sistema operativo o su proveedor de respaldo puede conservar una copia o restaurarla en otro dispositivo. Puedes administrar esa copia en la configuración de respaldo.</p>
+          <p>Conservamos los mensajes de soporte durante el tiempo necesario para atender tu solicitud y cumplir con las obligaciones legales aplicables. El servicio de alojamiento de la configuración, Google y GitHub administran la conservación de los datos que tratan. Borrar los datos locales del juego no elimina los que esos servicios ya hayan tratado.</p>
+        </section>
+
+        <section id="derechos" aria-labelledby="derechos-titulo">
+          <h2 id="derechos-titulo">Tus derechos y la privacidad de menores</h2>
+          <p>Según la legislación aplicable, incluida la LGPD de Brasil cuando corresponda, puedes tener derecho a recibir información, acceder a tus datos, corregirlos, solicitar su eliminación o retirar tu consentimiento. Contáctanos para ejercer tus derechos sobre los datos que tratamos. Para los datos que gestionan Google o GitHub, también puedes usar los controles y canales de contacto indicados en sus políticas de privacidad.</p>
+          <p>Si eres madre, padre o tutor legal y crees que recibimos datos personales de un menor sin la autorización requerida, contáctanos para que podamos revisar la solicitud y tomar las medidas pertinentes.</p>
+        </section>
+
+        <section id="contacto" aria-labelledby="contacto-titulo">
+          <h2 id="contacto-titulo">Contacto y actualizaciones</h2>
+          <p><strong>gumeracy</strong> es el desarrollador responsable de Devour Drive. Si tienes preguntas o solicitudes de privacidad, escribe a <a href="mailto:gumeracy@gmail.com">gumeracy@gmail.com</a>.</p>
+          <p>Actualizamos esta página cuando cambian las prácticas de privacidad o los requisitos aplicables. La fecha al inicio de la página indica la última actualización de esta política.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div><strong>Devour Drive</strong><span>Desarrollador · <a href="mailto:gumeracy@gmail.com">gumeracy@gmail.com</a></span></div>
+    <a href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
